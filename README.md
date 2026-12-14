@@ -53,10 +53,10 @@ interests: Open Source, Mobile Architecture, Islamic Tech, UI/UX Craftsmanship
 fun_fact: "Turns caffeine & clean logic into fluid user experiences ☕⚡"
 ```
 
-- 📱 **Mobile Development:** Architecting full-featured Android applications focusing on high FPS fluid animations, offline-first caching, and intuitive Material 3 UI.
-- 🚀 **Full-Stack Engineering:** Developing resilient REST APIs with PHP/Laravel and modern interactive web platforms with Next.js & Tailwind CSS.
-- 🤝 **Collaboration:** Actively open to collaborating on Android, Flutter, and Open-Source developer tools or Islamic technology projects.
-- 💬 **Ask me about:** Android lifecycle, UI performance optimization, Java/PHP integration, and scalable database design.
+- 📱 **Mobile Development:** Architecting full-featured Android applications focusing on high FPS fluid transitions, offline-first Room databases, and strict memory safety.
+- 🚀 **Full-Stack Engineering:** Developing resilient REST APIs with PHP/Laravel and modern interactive web apps with Next.js & React.
+- 🤝 **Collaboration:** Actively open to collaborating on Android, Flutter, and Open-Source developer tools.
+- 💬 **Ask me about:** Android lifecycle, UI performance optimization, Java/PHP integration, and scalable app architectures.
 
 ---
 
@@ -124,11 +124,11 @@ fun_fact: "Turns caffeine & clean logic into fluid user experiences ☕⚡"
       <h3 align="center">🕌 DeenOne</h3>
       <p align="center">
         <strong>The Ultimate Islamic Lifestyle Super App for Android</strong><br/>
-        Features: Offline Al-Quran & Audio, Verified Hadiths, Accurate Prayer Times & Azan, Qibla Compass, Ramadan Tools & Daily Duas.
+        Features: Offline Al-Quran & Audio, Verified Hadiths, Accurate Prayer Times & Azan, Qibla Compass, Ramadan Planner, Blood Bank & AI Duas.
       </p>
       <p align="center">
-        <img src="https://img.shields.io/badge/Android-Java%20%7C%20XML-3DDC84?style=flat-square&logo=android&logoColor=white" />
-        <img src="https://img.shields.io/badge/Backend-PHP%20%7C%20MySQL-777BB4?style=flat-square&logo=php&logoColor=white" />
+        <img src="https://img.shields.io/badge/Android-Java%20%7C%20XML-3DDC84?style=flat-square&logo=android" />
+        <img src="https://img.shields.io/badge/Backend-PHP%20%7C%20MySQL-777BB4?style=flat-square&logo=php" />
       </p>
       <p align="center">
         <a href="https://github.com/riadmonir/DeenOne"><b>Explore DeenOne →</b></a>
@@ -138,10 +138,10 @@ fun_fact: "Turns caffeine & clean logic into fluid user experiences ☕⚡"
       <h3 align="center">📖 Bangla Quran</h3>
       <p align="center">
         <strong>Modern Bangla Quran Web App & Datasets</strong><br/>
-        Complete Bengali translation, Ayah-by-Ayah audio streaming, multiple Tafsir datasets, responsive UI & fast search.
+        Complete Bengali translation, Ayah-by-Ayah audio streaming, multiple Tafsir datasets, responsive UI with dark mode support.
       </p>
       <p align="center">
-        <img src="https://img.shields.io/badge/Framework-Next.js%2014-black?style=flat-square&logo=nextdotjs&logoColor=white" />
+        <img src="https://img.shields.io/badge/Framework-Next.js%2014-black?style=flat-square&logo=nextdotjs" />
         <img src="https://img.shields.io/badge/Datasets-JSON%20%7C%20Audio-00d2ff?style=flat-square" />
       </p>
       <p align="center">
@@ -157,10 +157,10 @@ fun_fact: "Turns caffeine & clean logic into fluid user experiences ☕⚡"
 
 <div align="center">
   <a href="https://github.com/riadmonir">
-    <img src="https://github-readme-stats.vercel.app/api?username=riadmonir&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00d2ff&icon_color=00d2ff&text_color=c9d1d9" alt="GitHub Stats" width="48%" />
+    <img src="https://github-readme-stats.vercel.app/api?username=riadmonir&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00d2ff&icon_color=00d2ff&text_color=c9d1d9&rank_icon=github" height="175" alt="GitHub Stats" />
   </a>
   <a href="https://github.com/riadmonir">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=riadmonir&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00d2ff&text_color=c9d1d9" alt="Top Languages" width="48%" />
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=riadmonir&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00d2ff&text_color=c9d1d9" height="175" alt="Top Languages" />
   </a>
 </div>
 
@@ -168,7 +168,7 @@ fun_fact: "Turns caffeine & clean logic into fluid user experiences ☕⚡"
 
 <div align="center">
   <a href="https://github.com/riadmonir">
-    <img src="https://streak-stats.demolab.com/?user=riadmonir&theme=tokyonight&hide_border=true&background=0d1117&ring=00d2ff&fire=00d2ff&currStreakLabel=00d2ff" alt="GitHub Streak" />
+    <img src="https://streak-stats.demolab.com/?user=riadmonir&theme=tokyonight&hide_border=true&background=0d1117&stroke=00d2ff&ring=00d2ff&fire=00d2ff&currStreakNum=00d2ff" height="195" alt="GitHub Streak" />
   </a>
 </div>
 
